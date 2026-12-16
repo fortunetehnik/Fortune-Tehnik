@@ -1,0 +1,1081 @@
+    <!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fortune Tehnik — Jasa Servis, Cuci &amp; Perawatan AC Profesional Se-Jabodetabek</title>
+  <meta name="description" content="Fortune Tehnik melayani cuci AC, tambah freon, perbaikan AC bocor & tidak dingin, hingga bongkar pasang AC Se-Jabodetabek (Jakarta, Bogor, Depok, Tangerang, Bekasi). Buka setiap hari 08.00 - 22.00 WIB, pekerjaan bergaransi." />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Konfigurasi Tailwind Custom Colors & Fonts -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              dark: '#0F4C81',
+              primary: '#0284C7',
+              accent: '#38BDF8',
+              ice: '#E0F2FE',
+              surface: '#F8FAFC',
+            }
+          },
+          boxShadow: {
+            'soft': '0 10px 35px -5px rgba(15, 76, 129, 0.08)',
+            'card': '0 4px 20px -2px rgba(15, 76, 129, 0.06)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #FFFFFF;
+      color: #0F172A;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, h4, .font-heading {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .hero-pattern {
+      background-color: #F8FAFC;
+      background-image:
+        radial-gradient(at 88% 12%, rgba(56, 189, 248, 0.2) 0px, transparent 50%),
+        radial-gradient(at 10% 85%, rgba(2, 132, 199, 0.14) 0px, transparent 50%);
+    }
+    @keyframes subtlePulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+    .wa-float {
+      animation: subtlePulse 3s infinite ease-in-out;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-brand-accent/30 selection:text-brand-dark">
+
+  <!-- =========================================================
+       1. NAVBAR RESPONSIF
+  ========================================================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Logo Fortune Tehnik -->
+        <a href="#beranda" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-gradient-to-br from-brand-dark to-brand-primary text-white flex items-center justify-center shadow-md group-hover:scale-105 transition">
+            <i data-lucide="snowflake" class="w-5 h-5 sm:w-6 sm:h-6 text-brand-accent"></i>
+          </div>
+          <div>
+            <span class="font-heading font-extrabold text-lg sm:text-xl text-slate-900 tracking-tight block leading-none">
+              Fortune <span class="text-brand-primary">Tehnik</span>
+            </span>
+            <span class="text-[11px] font-medium text-slate-500 block mt-0.5">
+              Jasa Servis AC Se-Jabodetabek
+            </span>
+          </div>
+        </a>
+
+        <!-- Menu Navigasi Desktop -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700">
+          <a href="#beranda" class="hover:text-brand-primary transition">Beranda</a>
+          <a href="#layanan" class="hover:text-brand-primary transition">Layanan &amp; Harga</a>
+          <a href="#keunggulan" class="hover:text-brand-primary transition">Keunggulan</a>
+          <a href="#area-alamat" class="hover:text-brand-primary transition">Area &amp; Alamat</a>
+          <a href="#pesan-servis" class="hover:text-brand-primary transition">Pesan Servis</a>
+        </nav>
+
+        <!-- CTA Cepat WhatsApp + Toggle Mobile -->
+        <div class="flex items-center gap-2.5">
+          <a href="https://wa.me/6285841813887?text=Halo%20Fortune%20Tehnik%2C%20saya%20ingin%20konsultasi%20dan%20pesan%20servis%20AC."
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 px-3.5 sm:px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold shadow-sm transition">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span class="hidden sm:inline">0858-4181-3887</span>
+            <span class="sm:hidden">WhatsApp</span>
+          </a>
+
+          <button type="button" id="mobileMenuBtn" aria-label="Buka Menu Navigasi"
+                  class="lg:hidden p-2.5 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-100 transition">
+            <i data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dropdown Menu Mobile -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 py-4 space-y-2 shadow-lg">
+      <a href="#beranda" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-800 hover:bg-brand-ice/60 hover:text-brand-dark">Beranda</a>
+      <a href="#layanan" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-800 hover:bg-brand-ice/60 hover:text-brand-dark">Layanan &amp; Harga</a>
+      <a href="#keunggulan" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-800 hover:bg-brand-ice/60 hover:text-brand-dark">Keunggulan</a>
+      <a href="#area-alamat" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-800 hover:bg-brand-ice/60 hover:text-brand-dark">Area &amp; Alamat Kantor</a>
+      <a href="#pesan-servis" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-800 hover:bg-brand-ice/60 hover:text-brand-dark">Pesan Servis Online</a>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       2. HERO SECTION MODERN
+  ========================================================== -->
+  <section id="beranda" class="hero-pattern pt-10 pb-16 lg:pt-16 lg:pb-24 border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <!-- Kolom Teks Utama -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-brand-primary/25 shadow-2xs text-xs font-bold text-brand-dark">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+            <span>Buka Setiap Hari 08.00 – 22.00 WIB • Area Se-Jabodetabek</span>
+          </div>
+
+          <h1 class="font-heading font-extrabold text-3xl sm:text-4xl lg:text-5xl text-slate-900 leading-[1.15] tracking-tight">
+            Jasa Servis, Cuci &amp; Perawatan AC Profesional <span class="text-brand-primary">Bergaransi</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+            <strong>Fortune Tehnik</strong> siap mengembalikan kesejukan ruangan Anda. Teknisi berpengalaman melayani cuci AC, tambah freon, perbaikan AC bocor &amp; tidak dingin, hingga bongkar pasang unit ke seluruh wilayah <strong>Jakarta, Bogor, Depok, Tangerang, dan Bekasi</strong>.
+          </p>
+
+          <!-- Tombol CTA Utama -->
+          <div class="flex flex-col sm:flex-row gap-3.5 pt-1">
+            <a href="#pesan-servis"
+               class="inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-2xl bg-brand-dark hover:bg-brand-primary text-white font-heading font-bold text-sm sm:text-base shadow-lg shadow-brand-dark/20 transition">
+              <i data-lucide="calendar-check" class="w-5 h-5 text-brand-accent"></i>
+              <span>Pesan Servis Sekarang</span>
+            </a>
+
+            <a href="https://wa.me/6285841813887?text=Halo%20Fortune%20Tehnik%2C%20saya%20ingin%20konsultasi%20keluhan%20AC%20dan%20tanya%20jadwal%20teknisi."
+               target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-2xl bg-white hover:bg-emerald-50 text-slate-900 border border-slate-300 hover:border-emerald-500 font-heading font-bold text-sm sm:text-base shadow-sm transition">
+              <i data-lucide="message-circle" class="w-5 h-5 text-emerald-600"></i>
+              <span>Konsultasi WhatsApp</span>
+            </a>
+          </div>
+
+          <!-- Highlight Garansi & Kepercayaan -->
+          <div class="grid grid-cols-3 gap-3 sm:gap-5 pt-4 border-t border-slate-200/80 max-w-xl">
+            <div>
+              <p class="font-heading font-extrabold text-lg sm:text-2xl text-brand-dark">Bergaransi</p>
+              <p class="text-xs text-slate-600 font-medium">Jaminan Pengerjaan</p>
+            </div>
+            <div>
+              <p class="font-heading font-extrabold text-lg sm:text-2xl text-brand-primary">08–22 WIB</p>
+              <p class="text-xs text-slate-600 font-medium">Operasional Setiap Hari</p>
+            </div>
+            <div>
+              <p class="font-heading font-extrabold text-lg sm:text-2xl text-brand-dark">100%</p>
+              <p class="text-xs text-slate-600 font-medium">Harga Jujur di Awal</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kolom Kartu Ringkasan Layanan & Status Teknisi -->
+        <div class="lg:col-span-5">
+          <div class="bg-white rounded-3xl border border-slate-200/90 shadow-soft p-6 sm:p-8 space-y-6 relative overflow-hidden">
+            <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+              <div class="flex items-center gap-3">
+                <div class="w-12 h-12 rounded-2xl bg-brand-ice text-brand-primary flex items-center justify-center">
+                  <i data-lucide="shield-check" class="w-6 h-6"></i>
+                </div>
+                <div>
+                  <h2 class="font-heading font-bold text-base sm:text-lg text-slate-900">Garansi Resmi Fortune Tehnik</h2>
+                  <p class="text-xs text-slate-500">Teknisi Terlatih • Alat Lengkap &amp; Bersih</p>
+                </div>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 text-xs font-bold">Ready</span>
+            </div>
+
+            <div class="space-y-3.5 text-sm">
+              <div class="flex items-start gap-3 p-3 rounded-2xl bg-brand-surface border border-slate-200/70">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-brand-primary shrink-0 mt-0.5"></i>
+                <div>
+                  <p class="font-semibold text-slate-900">Diagnosa Akurat Sebelum Tindakan</p>
+                  <p class="text-xs text-slate-600 mt-0.5">Tekanan freon, ampere kompresor, dan jalur pembuangan dicek transparan di depan Anda.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3 p-3 rounded-2xl bg-brand-surface border border-slate-200/70">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-brand-primary shrink-0 mt-0.5"></i>
+                <div>
+                  <p class="font-semibold text-slate-900">Melayani Semua Merek &amp; Tipe AC</p>
+                  <p class="text-xs text-slate-600 mt-0.5">Daikin, Panasonic, LG, Sharp, Samsung, Gree, Mitsubishi, Midea (Split, Inverter, Cassette, Standing).</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3 p-3 rounded-2xl bg-brand-surface border border-slate-200/70">
+                <i data-lucide="map-pin" class="w-5 h-5 text-brand-primary shrink-0 mt-0.5"></i>
+                <div>
+                  <p class="font-semibold text-slate-900">Kantor &amp; Workshop Resmi Tangerang</p>
+                  <p class="text-xs text-slate-600 mt-0.5">Jl. Pinang-Kunciran No.113, Kunciran Indah, Kec. Pinang, Kota Tangerang — siap meluncur Se-Jabodetabek.</p>
+                </div>
+              </div>
+            </div>
+
+            <a href="https://wa.me/6285841813887?text=Halo%20Fortune%20Tehnik%2C%20mohon%20info%20ketersediaan%20teknisi%20hari%20ini."
+               target="_blank" rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-5 rounded-xl bg-brand-primary hover:bg-brand-dark text-white font-semibold text-sm transition">
+              <i data-lucide="phone-call" class="w-4 h-4"></i>
+              <span>Hubungi Admin: 0858-4181-3887</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       3. KATALOG LAYANAN & ESTIMASI HARGA TRANSPARAN
+  ========================================================== -->
+  <section id="layanan" class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-brand-ice text-brand-dark text-xs font-bold uppercase tracking-wider mb-3">
+          Layanan &amp; Estimasi Harga Transparan
+        </span>
+        <h2 class="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-slate-900">
+          Solusi Lengkap Perawatan &amp; Perbaikan AC Anda
+        </h2>
+        <p class="text-slate-600 mt-3 text-sm sm:text-base">
+          Klik <strong>Pesan via WhatsApp</strong> pada kartu layanan untuk otomatis mengirim jenis layanan yang dipilih ke admin Fortune Tehnik.
+        </p>
+      </div>
+
+      <!-- Grid 5 Katalog Layanan Utama -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Layanan 1: Cuci AC / Cleaning -->
+        <div class="group bg-brand-surface hover:bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 hover:border-brand-primary/50 shadow-card hover:shadow-soft transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-5">
+              <div class="w-12 h-12 rounded-2xl bg-brand-ice text-brand-primary group-hover:bg-brand-primary group-hover:text-white flex items-center justify-center transition">
+                <i data-lucide="droplets" class="w-6 h-6"></i>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-sky-100 text-brand-dark text-xs font-extrabold">
+                Mulai Rp 75.000
+              </span>
+            </div>
+            <h3 class="font-heading font-bold text-lg text-slate-900 mb-2">
+              Cuci AC / Cleaning
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">
+              Pembersihan menyeluruh filter udara, sirip evaporator indoor, kipas blower, saluran pembuangan air, serta kondensor outdoor menggunakan mesin jet cleaner bertekanan terukur dan plastik pelindung anti-ciprat.
+            </p>
+          </div>
+          <div class="space-y-2 pt-2 border-t border-slate-200/70">
+            <a href="https://wa.me/6285841813887?text=Halo%20Fortune%20Tehnik%2C%20saya%20ingin%20memesan%20layanan%20*Cuci%20AC%20%2F%20Cleaning*%20(mulai%20Rp%2075.000).%20Mohon%20info%20jadwal%20teknisi."
+               target="_blank" rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow-xs transition">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Pesan via WhatsApp</span>
+            </a>
+            <button type="button" onclick="selectServiceAndScroll('Cuci AC / Cleaning')"
+                    class="w-full inline-flex items-center justify-center gap-1.5 py-2 px-4 rounded-xl bg-white hover:bg-brand-ice/60 text-brand-dark border border-slate-300 text-xs font-semibold transition">
+              <span>Isi Form Jadwal Kunjungan</span>
+              <i data-lucide="arrow-down" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Layanan 2: Tambah / Isi Ulang Freon -->
+        <div class="group bg-brand-surface hover:bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 hover:border-brand-primary/50 shadow-card hover:shadow-soft transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-5">
+              <div class="w-12 h-12 rounded-2xl bg-brand-ice text-brand-primary group-hover:bg-brand-primary group-hover:text-white flex items-center justify-center transition">
+                <i data-lucide="gauge" class="w-6 h-6"></i>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-sky-100 text-brand-dark text-xs font-extrabold">
+                Mulai Rp 150.000
+              </span>
+            </div>
+            <h3 class="font-heading font-bold text-lg text-slate-900 mb-2">
+              Tambah / Isi Ulang Freon (R32, R410A, R22)
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">
+              Pengukuran tekanan PSI dan arus ampere kompresor secara akurat sebelum pengisian refrigeran murni berstandar pabrik (R32, R410A, maupun R22) agar suhu ruangan cepat dingin dan hemat daya.
+            </p>
+          </div>
+          <div class="space-y-2 pt-2 border-t border-slate-200/70">
+            <a href="https://wa.me/6285841813887?text=Halo%20Fortune%20Tehnik%2C%20saya%20ingin%20memesan%20layanan%20*Tambah%20%2F%20Isi%20Ulang%20Freon%20(R32%2C%20R410A%2C%20R22)*%20(mulai%20Rp%20150.000).%20Mohon%20info%20jadwal%20teknisi."
+               target="_blank" rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow-xs transition">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Pesan via WhatsApp</span>
+            </a>
+            <button type="button" onclick="selectServiceAndScroll('Tambah / Isi Ulang Freon (R32, R410A, R22)')"
+                    class="w-full inline-flex items-center justify-center gap-1.5 py-2 px-4 rounded-xl bg-white hover:bg-brand-ice/60 text-brand-dark border border-slate-300 text-xs font-semibold transition">
+              <span>Isi Form Jadwal Kunjungan</span>
+              <i data-lucide="arrow-down" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Layanan 3: Perbaikan AC Tidak Dingin / Bocor Air / Error -->
+        <div class="group bg-brand-surface hover:bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 hover:border-brand-primary/50 shadow-card hover:shadow-soft transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-5">
+              <div class="w-12 h-12 rounded-2xl bg-brand-ice text-brand-primary group-hover:bg-brand-primary group-hover:text-white flex items-center justify-center transition">
+                <i data-lucide="wrench" class="w-6 h-6"></i>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-sky-100 text-brand-dark text-xs font-extrabold">
+                Mulai Rp 100.000
+              </span>
+            </div>
+            <h3 class="font-heading font-bold text-lg text-slate-900 mb-2">
+              Perbaikan AC Tidak Dingin / Bocor Air / Error
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">
+              Penanganan tuntas untuk AC menetes air di dalam ruangan, keluar angin saja tanpa dingin, pipa membeku bunga es, lampu indikator berkedip error, hingga perbaikan kapasitor, sensor, dan modul PCB.
+            </p>
+          </div>
+          <div class="space-y-2 pt-2 border-t border-slate-200/70">
+            <a href="https://wa.me/6285841813887?text=Halo%20Fortune%20Tehnik%2C%20saya%20ingin%20memesan%20layanan%20*Perbaikan%20AC%20Tidak%20Dingin%20%2F%20Bocor%20Air%20%2F%20Error*%20(mulai%20Rp%20100.000).%20Mohon%20info%20jadwal%20teknisi."
+               target="_blank" rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow-xs transition">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Pesan via WhatsApp</span>
+            </a>
+            <button type="button" onclick="selectServiceAndScroll('Perbaikan AC Tidak Dingin / Bocor Air / Error')"
+                    class="w-full inline-flex items-center justify-center gap-1.5 py-2 px-4 rounded-xl bg-white hover:bg-brand-ice/60 text-brand-dark border border-slate-300 text-xs font-semibold transition">
+              <span>Isi Form Jadwal Kunjungan</span>
+              <i data-lucide="arrow-down" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Layanan 4: Bongkar Pasang AC Baru / Pindahan -->
+        <div class="group bg-brand-surface hover:bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 hover:border-brand-primary/50 shadow-card hover:shadow-soft transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-5">
+              <div class="w-12 h-12 rounded-2xl bg-brand-ice text-brand-primary group-hover:bg-brand-primary group-hover:text-white flex items-center justify-center transition">
+                <i data-lucide="move" class="w-6 h-6"></i>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-sky-100 text-brand-dark text-xs font-extrabold">
+                Mulai Rp 250.000
+              </span>
+            </div>
+            <h3 class="font-heading font-bold text-lg text-slate-900 mb-2">
+              Bongkar Pasang AC Baru / Pindahan
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">
+              Jasa pemasangan unit AC baru maupun relokasi/pindahan AC lama dengan teknik pump-down aman agar freon tidak terbuang, penataan pipa tembaga rapi, serta proses vakum instalasi sesuai standar.
+            </p>
+          </div>
+          <div class="space-y-2 pt-2 border-t border-slate-200/70">
+            <a href="https://wa.me/6285841813887?text=Halo%20Fortune%20Tehnik%2C%20saya%20ingin%20memesan%20layanan%20*Bongkar%20Pasang%20AC%20Baru%20%2F%20Pindahan*%20(mulai%20Rp%20250.000).%20Mohon%20info%20jadwal%20teknisi."
+               target="_blank" rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow-xs transition">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Pesan via WhatsApp</span>
+            </a>
+            <button type="button" onclick="selectServiceAndScroll('Bongkar Pasang AC Baru / Pindahan')"
+                    class="w-full inline-flex items-center justify-center gap-1.5 py-2 px-4 rounded-xl bg-white hover:bg-brand-ice/60 text-brand-dark border border-slate-300 text-xs font-semibold transition">
+              <span>Isi Form Jadwal Kunjungan</span>
+              <i data-lucide="arrow-down" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Layanan 5: Perawatan Berkala Rumah, Kantor, Ruko & Apartemen -->
+        <div class="group md:col-span-2 lg:col-span-2 bg-gradient-to-br from-brand-surface to-brand-ice/40 hover:bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 hover:border-brand-primary/50 shadow-card hover:shadow-soft transition flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-start justify-between gap-3 mb-5">
+              <div class="w-12 h-12 rounded-2xl bg-brand-dark text-brand-accent group-hover:bg-brand-primary group-hover:text-white flex items-center justify-center transition">
+                <i data-lucide="building-2" class="w-6 h-6"></i>
+              </div>
+              <span class="px-3.5 py-1 rounded-full bg-brand-dark text-white text-xs font-bold">
+                Paket Kontrak &amp; Multi-Unit Hemat
+              </span>
+            </div>
+            <h3 class="font-heading font-bold text-lg sm:text-xl text-slate-900 mb-2">
+              Perawatan Berkala Rumah, Kantor, Ruko &amp; Apartemen
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5 max-w-2xl">
+              Program perawatan rutin terjadwal (bulanan / triwulan) untuk hunian keluarga, apartemen, gedung perkantoran, klinik, sekolah, dan tempat usaha di seluruh Jabodetabek. Dilengkapi pengecekan menyeluruh tiap unit dan penawaran harga spesial untuk jumlah unit banyak.
+            </p>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-3 pt-2 border-t border-slate-200/70">
+            <a href="https://wa.me/6285841813887?text=Halo%20Fortune%20Tehnik%2C%20saya%20ingin%20konsultasi%20layanan%20*Perawatan%20Berkala%20Rumah%2C%20Kantor%2C%20Ruko%20%26%20Apartemen*.%20Mohon%20info%20penawarannya."
+               target="_blank" rel="noopener noreferrer"
+               class="flex-1 inline-flex items-center justify-center gap-2 py-3 px-5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow-xs transition">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Pesan via WhatsApp</span>
+            </a>
+            <button type="button" onclick="selectServiceAndScroll('Perawatan Berkala Rumah, Kantor, Ruko & Apartemen')"
+                    class="sm:w-auto inline-flex items-center justify-center gap-2 py-3 px-5 rounded-xl bg-white hover:bg-brand-ice/60 text-brand-dark border border-slate-300 text-xs sm:text-sm font-semibold transition">
+              <span>Isi Form Jadwal Kunjungan</span>
+              <i data-lucide="arrow-down" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Catatan Estimasi Biaya -->
+      <div class="mt-8 rounded-2xl bg-brand-surface border border-slate-200/80 px-5 py-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs sm:text-sm text-slate-600">
+        <div class="flex items-start sm:items-center gap-2.5">
+          <i data-lucide="info" class="w-5 h-5 text-brand-primary shrink-0 mt-0.5 sm:mt-0"></i>
+          <span>Tarif akhir menyesuaikan kapasitas PK AC (0.5 PK – 2 PK / Cassette / Standing) dan kebutuhan komponen. Teknisi selalu mengonfirmasi harga sebelum pengerjaan dimulai.</span>
+        </div>
+        <a href="https://wa.me/6285841813887?text=Halo%20Fortune%20Tehnik%2C%20saya%20ingin%20tanya%20rincian%20biaya%20servis%20AC%20saya."
+           target="_blank" rel="noopener noreferrer"
+           class="font-bold text-brand-primary hover:text-brand-dark whitespace-nowrap">
+          Tanya Rincian Tarif →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       4. KEUNGGULAN FORTUNE TEHNIK
+  ========================================================== -->
+  <section id="keunggulan" class="py-16 lg:py-24 bg-brand-surface border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-brand-ice text-brand-dark text-xs font-bold uppercase tracking-wider mb-3">
+          Mengapa Memilih Kami
+        </span>
+        <h2 class="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-slate-900">
+          Keunggulan Layanan Fortune Tehnik
+        </h2>
+        <p class="text-slate-600 mt-3 text-sm sm:text-base">
+          Standar pengerjaan rapi, jujur, dan bergaransi demi kenyamanan rumah dan tempat usaha Anda.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Keunggulan 1 -->
+        <div class="bg-white p-6 rounded-3xl border border-slate-200/90 shadow-card">
+          <div class="w-12 h-12 rounded-2xl bg-brand-dark text-brand-accent flex items-center justify-center mb-4">
+            <i data-lucide="user-check" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-slate-900 mb-2">Teknisi Berpengalaman &amp; Jujur</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Ditangani langsung oleh teknisi ahli yang ramah, komunikatif, dan memberikan solusi tepat tanpa mengada-ada kerusakan.
+          </p>
+        </div>
+
+        <!-- Keunggulan 2 -->
+        <div class="bg-white p-6 rounded-3xl border border-slate-200/90 shadow-card">
+          <div class="w-12 h-12 rounded-2xl bg-brand-primary text-white flex items-center justify-center mb-4">
+            <i data-lucide="shield-check" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-slate-900 mb-2">Pekerjaan Bergaransi</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Setiap layanan servis, perbaikan, maupun bongkar pasang dilengkapi jaminan pekerjaan bergaransi agar Anda tenang dan puas.
+          </p>
+        </div>
+
+        <!-- Keunggulan 3 -->
+        <div class="bg-white p-6 rounded-3xl border border-slate-200/90 shadow-card">
+          <div class="w-12 h-12 rounded-2xl bg-brand-dark text-brand-accent flex items-center justify-center mb-4">
+            <i data-lucide="zap" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-slate-900 mb-2">Respon Cepat Se-Jabodetabek</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Siap melayani panggilan ke seluruh area Jakarta, Bogor, Depok, Tangerang, dan Bekasi setiap hari pukul 08.00 – 22.00 WIB.
+          </p>
+        </div>
+
+        <!-- Keunggulan 4 -->
+        <div class="bg-white p-6 rounded-3xl border border-slate-200/90 shadow-card">
+          <div class="w-12 h-12 rounded-2xl bg-brand-primary text-white flex items-center justify-center mb-4">
+            <i data-lucide="sparkles" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-slate-900 mb-2">Peralatan Lengkap &amp; Bersih</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Membawa peralatan kerja lengkap termasuk plastik pelindung cuci AC dan manifold digital sehingga ruangan tetap bersih.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       5. AREA JANGKAUAN & ALAMAT KANTOR RESMI (2 KOLOM SEIMBANG)
+  ========================================================== -->
+  <section id="area-alamat" class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-brand-ice text-brand-dark text-xs font-bold uppercase tracking-wider mb-3">
+          Jangkauan Layanan &amp; Lokasi Kantor
+        </span>
+        <h2 class="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-slate-900">
+          Area Layanan Se-Jabodetabek &amp; Alamat Kantor Resmi
+        </h2>
+        <p class="text-slate-600 mt-3 text-sm sm:text-base">
+          Kami melayani panggilan langsung ke lokasi pelanggan di seluruh Jabodetabek serta memiliki kantor/workshop resmi yang jelas.
+        </p>
+      </div>
+
+      <!-- Layout 2 Kolom Seimbang -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+        <!-- Kolom 1: Area Jangkauan Se-Jabodetabek & Jam Operasional -->
+        <div class="bg-gradient-to-br from-brand-surface to-brand-ice/40 rounded-3xl border border-slate-200/90 p-6 sm:p-8 lg:p-9 shadow-card flex flex-col justify-between space-y-6">
+          <div class="space-y-4">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-brand-primary/20 text-brand-dark text-xs font-bold uppercase tracking-wider">
+              <i data-lucide="map" class="w-3.5 h-3.5 text-brand-primary"></i>
+              <span>Area Jangkauan Layanan</span>
+            </div>
+
+            <h3 class="font-heading font-extrabold text-xl sm:text-2xl text-slate-900">
+              Melayani Panggilan Teknisi <span class="text-brand-primary">Se-Jabodetabek</span>
+            </h3>
+
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+              Tim teknisi <strong>Fortune Tehnik</strong> siap datang ke rumah, apartemen, kantor, ruko, maupun instansi Anda di seluruh wilayah Jabodetabek:
+            </p>
+
+            <!-- Badge Kota Jabodetabek -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
+              <div class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-white border border-slate-200/90 text-xs sm:text-sm font-semibold text-slate-800 shadow-2xs">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-primary shrink-0"></i>
+                <span>DKI Jakarta (Semua Wilayah)</span>
+              </div>
+              <div class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-white border border-slate-200/90 text-xs sm:text-sm font-semibold text-slate-800 shadow-2xs">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-primary shrink-0"></i>
+                <span>Kota &amp; Kab. Tangerang / Tangsel</span>
+              </div>
+              <div class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-white border border-slate-200/90 text-xs sm:text-sm font-semibold text-slate-800 shadow-2xs">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-primary shrink-0"></i>
+                <span>Kota Depok</span>
+              </div>
+              <div class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-white border border-slate-200/90 text-xs sm:text-sm font-semibold text-slate-800 shadow-2xs">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-primary shrink-0"></i>
+                <span>Kota &amp; Kab. Bogor</span>
+              </div>
+              <div class="sm:col-span-2 flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-white border border-slate-200/90 text-xs sm:text-sm font-semibold text-slate-800 shadow-2xs">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-primary shrink-0"></i>
+                <span>Kota &amp; Kab. Bekasi</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Info Jam Operasional -->
+          <div class="rounded-2xl bg-white border border-slate-200/90 p-4 flex items-center gap-3.5">
+            <div class="w-11 h-11 rounded-xl bg-brand-dark text-brand-accent flex items-center justify-center shrink-0">
+              <i data-lucide="clock" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-brand-primary">Jam Operasional Layanan</p>
+              <p class="font-heading font-extrabold text-base text-slate-900">Setiap Hari (Senin – Minggu): 08.00 – 22.00 WIB</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kolom 2: Kartu Alamat Kantor Resmi & Tombol Google Maps -->
+        <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 lg:p-9 shadow-soft flex flex-col justify-between space-y-6">
+          <div class="space-y-4">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-ice text-brand-dark text-xs font-bold uppercase tracking-wider">
+              <i data-lucide="building" class="w-3.5 h-3.5 text-brand-primary"></i>
+              <span>Alamat Kantor &amp; Workshop Resmi</span>
+            </div>
+
+            <h3 class="font-heading font-extrabold text-xl sm:text-2xl text-slate-900">
+              Kantor Pusat <span class="text-brand-primary">Fortune Tehnik</span>
+            </h3>
+
+            <!-- Box Alamat Lengkap -->
+            <div class="rounded-2xl bg-brand-surface border border-slate-200/90 p-5 space-y-3">
+              <div class="flex items-start gap-3.5">
+                <div class="w-11 h-11 rounded-xl bg-brand-primary text-white flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="map-pin" class="w-5 h-5"></i>
+                </div>
+                <div class="space-y-1">
+                  <p class="font-heading font-bold text-base text-slate-900">Fortune Tehnik — Tangerang</p>
+                  <p class="text-sm sm:text-base text-slate-700 leading-relaxed font-medium">
+                    Jl. Pinang-Kunciran No.113 RT/RW 010/002, Kunciran Indah, Kec. Pinang, Kota Tangerang, Banten 15144
+                  </p>
+                </div>
+              </div>
+
+              <div class="pt-3 border-t border-slate-200/80 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600">
+                <span class="inline-flex items-center gap-1.5 font-semibold text-slate-800">
+                  <i data-lucide="phone" class="w-3.5 h-3.5 text-brand-primary"></i>
+                  WhatsApp / Telp: 0858-4181-3887
+                </span>
+                <span class="inline-flex items-center gap-1.5 font-semibold text-emerald-700">
+                  <i data-lucide="check-circle" class="w-3.5 h-3.5"></i>
+                  Buka 08.00 – 22.00 WIB
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tombol CTA Buka di Google Maps & Chat WA -->
+          <div class="space-y-3 pt-1">
+            <a href="https://maps.google.com/?q=Jl.+Pinang-Kunciran+No.113+Kunciran+Indah+Pinang+Tangerang+15144"
+               target="_blank" rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-2xl bg-brand-dark hover:bg-brand-primary text-white font-heading font-bold text-sm sm:text-base shadow-md transition">
+              <i data-lucide="map-pinned" class="w-5 h-5 text-brand-accent"></i>
+              <span>Buka di Google Maps</span>
+              <i data-lucide="external-link" class="w-4 h-4 opacity-80"></i>
+            </a>
+
+            <a href="https://wa.me/6285841813887?text=Halo%20Fortune%20Tehnik%2C%20saya%20ingin%20konfirmasi%20jadwal%20kunjungan%20teknisi."
+               target="_blank" rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 font-semibold text-xs sm:text-sm transition">
+              <i data-lucide="message-circle" class="w-4 h-4 text-emerald-600"></i>
+              <span>Chat WhatsApp Admin (0858-4181-3887)</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       6. FORMULIR PEMESANAN SERVIS ONLINE + WHATSAPP PREVIEW
+  ========================================================== -->
+  <section id="pesan-servis" class="py-16 lg:py-24 bg-brand-surface border-t border-slate-200/80">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-brand-ice text-brand-dark text-xs font-bold uppercase tracking-wider mb-3">
+          Pemesanan Online Cepat
+        </span>
+        <h2 class="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-slate-900">
+          Formulir Jadwal Kunjungan Teknisi AC
+        </h2>
+        <p class="text-slate-600 mt-3 text-sm sm:text-base">
+          Lengkapi formulir di bawah ini untuk memformat pesan pesanan Anda secara otomatis dan langsung mengirimkannya ke WhatsApp <strong>Fortune Tehnik (0858-4181-3887)</strong>.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-3xl border border-slate-200 shadow-soft p-6 sm:p-10">
+        <form id="bookingForm" class="space-y-5" novalidate>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <!-- Nama Lengkap -->
+            <div>
+              <label for="custName" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                Nama Lengkap <span class="text-rose-500">*</span>
+              </label>
+              <input type="text" id="custName" required placeholder="Contoh: Budi Santoso"
+                     class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 focus:border-brand-primary focus:ring-2 focus:ring-brand-primary/20 focus:outline-none" />
+            </div>
+
+            <!-- Nomor WhatsApp -->
+            <div>
+              <label for="custPhone" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                Nomor WhatsApp Anda <span class="text-rose-500">*</span>
+              </label>
+              <input type="tel" id="custPhone" required placeholder="Contoh: 0812xxxxxxxx"
+                     class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 focus:border-brand-primary focus:ring-2 focus:ring-brand-primary/20 focus:outline-none" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <!-- Wilayah Jabodetabek -->
+            <div>
+              <label for="custRegion" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                Wilayah Jabodetabek <span class="text-rose-500">*</span>
+              </label>
+              <select id="custRegion" required
+                      class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 focus:border-brand-primary focus:ring-2 focus:ring-brand-primary/20 focus:outline-none">
+                <option value="Kota / Kab. Tangerang & Tangsel">Kota / Kab. Tangerang &amp; Tangsel</option>
+                <option value="DKI Jakarta (Barat / Selatan / Pusat / Timur / Utara)">DKI Jakarta</option>
+                <option value="Kota Depok">Kota Depok</option>
+                <option value="Kota / Kab. Bogor">Kota / Kab. Bogor</option>
+                <option value="Kota / Kab. Bekasi">Kota / Kab. Bekasi</option>
+              </select>
+            </div>
+
+            <!-- Alamat Lengkap -->
+            <div class="md:col-span-2">
+              <label for="custAddress" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                Alamat Lengkap Kunjungan <span class="text-rose-500">*</span>
+              </label>
+              <input type="text" id="custAddress" required placeholder="Contoh: Perumahan Banjar Wijaya Blok A5 No. 12, Cipondoh, Tangerang"
+                     class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 focus:border-brand-primary focus:ring-2 focus:ring-brand-primary/20 focus:outline-none" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <!-- Jenis Layanan -->
+            <div>
+              <label for="serviceType" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                Jenis Layanan <span class="text-rose-500">*</span>
+              </label>
+              <select id="serviceType" required
+                      class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 focus:border-brand-primary focus:ring-2 focus:ring-brand-primary/20 focus:outline-none">
+                <option value="Cuci AC / Cleaning">Cuci AC / Cleaning (mulai Rp 75.000)</option>
+                <option value="Tambah / Isi Ulang Freon (R32, R410A, R22)">Tambah / Isi Ulang Freon R32, R410A, R22 (mulai Rp 150.000)</option>
+                <option value="Perbaikan AC Tidak Dingin / Bocor Air / Error">Perbaikan AC Tidak Dingin / Bocor Air / Error (mulai Rp 100.000)</option>
+                <option value="Bongkar Pasang AC Baru / Pindahan">Bongkar Pasang AC Baru / Pindahan (mulai Rp 250.000)</option>
+                <option value="Perawatan Berkala Rumah, Kantor, Ruko & Apartemen">Perawatan Berkala Rumah, Kantor, Ruko &amp; Apartemen</option>
+              </select>
+            </div>
+
+            <!-- Jenis / PK AC & Jumlah Unit -->
+            <div>
+              <label for="unitDetail" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                Jenis / PK AC &amp; Jumlah Unit <span class="text-rose-500">*</span>
+              </label>
+              <input type="text" id="unitDetail" required value="1 Unit AC Split (0.5 - 1 PK)" placeholder="Contoh: 2 Unit AC Split Inverter (1 PK & 1.5 PK)"
+                     class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 focus:border-brand-primary focus:ring-2 focus:ring-brand-primary/20 focus:outline-none" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <!-- Tanggal Kunjungan -->
+            <div>
+              <label for="visitDate" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                Tanggal Kunjungan <span class="text-rose-500">*</span>
+              </label>
+              <input type="date" id="visitDate" required
+                     class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 focus:border-brand-primary focus:ring-2 focus:ring-brand-primary/20 focus:outline-none" />
+            </div>
+
+            <!-- Slot Jam Kunjungan (08.00 - 22.00 WIB) -->
+            <div>
+              <label for="visitTime" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                Slot Jam Kunjungan (08.00 – 22.00 WIB)
+              </label>
+              <select id="visitTime"
+                      class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 focus:border-brand-primary focus:ring-2 focus:ring-brand-primary/20 focus:outline-none">
+                <option value="Pagi (08.00 – 12.00 WIB)">Pagi (08.00 – 12.00 WIB)</option>
+                <option value="Siang (12.00 – 16.00 WIB)">Siang (12.00 – 16.00 WIB)</option>
+                <option value="Sore (16.00 – 19.00 WIB)">Sore (16.00 – 19.00 WIB)</option>
+                <option value="Malam (19.00 – 22.00 WIB)">Malam (19.00 – 22.00 WIB)</option>
+                <option value="Secepatnya / Fleksibel (08.00 – 22.00 WIB)">Secepatnya / Fleksibel (08.00 – 22.00 WIB)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Keluhan Tambahan -->
+          <div>
+            <label for="custNotes" class="block text-sm font-semibold text-slate-800 mb-1.5">
+              Keluhan / Catatan Tambahan (Opsional)
+            </label>
+            <textarea id="custNotes" rows="3" placeholder="Contoh: AC merek Daikin 1 PK kurang dingin dan menetes air di unit indoor."
+                      class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 focus:border-brand-primary focus:ring-2 focus:ring-brand-primary/20 focus:outline-none"></textarea>
+          </div>
+
+          <!-- Pesan Validasi Inline -->
+          <div id="formErrorBanner" class="hidden rounded-xl bg-rose-50 border border-rose-200 px-4 py-3 text-sm text-rose-700 flex items-center gap-2">
+            <i data-lucide="alert-circle" class="w-4 h-4 shrink-0"></i>
+            <span id="formErrorText">Mohon lengkapi semua kolom wajib yang bertanda bintang (*).</span>
+          </div>
+
+          <!-- Submit Button -->
+          <div class="pt-2">
+            <button type="submit"
+                    class="w-full inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-heading font-bold text-base shadow-lg shadow-emerald-600/20 transition">
+              <i data-lucide="message-circle" class="w-5 h-5"></i>
+              <span>Kirim Pesanan ke WhatsApp Fortune Tehnik</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       7. FOOTER PROFESIONAL
+  ========================================================== -->
+  <footer class="bg-slate-900 text-slate-300 pt-14 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-800">
+        <!-- Ringkasan Usaha -->
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-brand-primary flex items-center justify-center text-white">
+              <i data-lucide="snowflake" class="w-5 h-5 text-brand-accent"></i>
+            </div>
+            <span class="font-heading font-extrabold text-xl text-white">
+              Fortune <span class="text-brand-accent">Tehnik</span>
+            </span>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Jasa servis, perawatan rutin, bongkar pasang, dan perbaikan AC profesional &amp; bergaransi untuk hunian, kantor, ruko, dan apartemen di seluruh wilayah <strong>Jabodetabek</strong>.
+          </p>
+        </div>
+
+        <!-- Daftar Layanan -->
+        <div>
+          <h3 class="font-heading font-bold text-white text-sm uppercase tracking-wider mb-4">Daftar Layanan</h3>
+          <ul class="space-y-2.5 text-sm text-slate-400">
+            <li><a href="#layanan" class="hover:text-brand-accent transition">Cuci AC / Cleaning</a></li>
+            <li><a href="#layanan" class="hover:text-brand-accent transition">Tambah / Isi Ulang Freon (R32, R410A, R22)</a></li>
+            <li><a href="#layanan" class="hover:text-brand-accent transition">Perbaikan AC Tidak Dingin / Bocor Air</a></li>
+            <li><a href="#layanan" class="hover:text-brand-accent transition">Bongkar Pasang AC Baru / Pindahan</a></li>
+            <li><a href="#layanan" class="hover:text-brand-accent transition">Perawatan Berkala Kantor &amp; Apartemen</a></li>
+          </ul>
+        </div>
+
+        <!-- Jam Operasional & Area -->
+        <div>
+          <h3 class="font-heading font-bold text-white text-sm uppercase tracking-wider mb-4">Operasional &amp; Area</h3>
+          <ul class="space-y-3 text-sm text-slate-400">
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="clock" class="w-4 h-4 text-brand-accent shrink-0 mt-0.5"></i>
+              <span><strong class="text-slate-200">Setiap Hari:</strong><br />08.00 – 22.00 WIB</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="map" class="w-4 h-4 text-brand-accent shrink-0 mt-0.5"></i>
+              <span><strong class="text-slate-200">Area Jangkauan:</strong><br />Se-Jabodetabek (Jakarta, Bogor, Depok, Tangerang, dan Bekasi)</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Kontak & Alamat Kantor Resmi -->
+        <div>
+          <h3 class="font-heading font-bold text-white text-sm uppercase tracking-wider mb-4">Kontak &amp; Alamat Kantor</h3>
+          <ul class="space-y-3 text-sm text-slate-400">
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="message-circle" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+              <a href="https://wa.me/6285841813887?text=Halo%20Fortune%20Tehnik%2C%20saya%20ingin%20bertanya%20mengenai%20layanan%20servis%20AC."
+                 target="_blank" rel="noopener noreferrer"
+                 class="hover:text-white transition font-semibold text-slate-200">
+                0858-4181-3887 (WhatsApp)
+              </a>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="map-pin" class="w-4 h-4 text-brand-accent shrink-0 mt-1"></i>
+              <div class="space-y-1.5">
+                <span class="block leading-relaxed">
+                  Jl. Pinang-Kunciran No.113 RT/RW 010/002, Kunciran Indah, Kec. Pinang, Kota Tangerang, Banten 15144
+                </span>
+                <a href="https://maps.google.com/?q=Jl.+Pinang-Kunciran+No.113+Kunciran+Indah+Pinang+Tangerang+15144"
+                   target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-accent hover:text-white transition">
+                  <span>Lihat di Google Maps</span>
+                  <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                </a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <p>© 2026 Fortune Tehnik — Jasa Servis AC Se-Jabodetabek • WA: 0858-4181-3887.</p>
+        <p>Kunciran Indah, Kec. Pinang, Kota Tangerang • Buka 08.00 – 22.00 WIB</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       8. FLOATING WHATSAPP BUTTON
+  ========================================================== -->
+  <a href="https://wa.me/6285841813887?text=Halo%20Fortune%20Tehnik%2C%20saya%20ingin%20tanya%20jadwal%20servis%20AC."
+     target="_blank" rel="noopener noreferrer" aria-label="Chat WhatsApp Fortune Tehnik 0858-4181-3887"
+     class="wa-float fixed bottom-5 right-5 z-40 inline-flex items-center gap-2.5 px-4 py-3.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-xl border border-emerald-400/30 transition">
+    <i data-lucide="message-circle" class="w-6 h-6"></i>
+    <span class="hidden sm:inline text-sm font-bold pr-1">Chat WhatsApp</span>
+  </a>
+
+  <!-- =========================================================
+       MODAL PRATINJAU & KONFIRMASI PESAN WHATSAPP
+  ========================================================== -->
+  <div id="confirmationModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-xs p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full shadow-2xl border border-slate-200 overflow-hidden">
+      <div class="bg-gradient-to-r from-brand-dark to-brand-primary px-6 py-4 flex items-center justify-between text-white">
+        <div class="flex items-center gap-2.5">
+          <i data-lucide="check-circle" class="w-5 h-5 text-brand-accent"></i>
+          <h3 class="font-heading font-bold text-base sm:text-lg">Ringkasan Pesanan Servis AC</h3>
+        </div>
+        <button type="button" id="closeModalBtn" aria-label="Tutup Modal"
+                class="p-1.5 rounded-lg hover:bg-white/15 text-white transition">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div class="p-6 space-y-4">
+        <p class="text-sm text-slate-600">
+          Format pesanan Anda sudah siap. Silakan lanjutkan pengiriman pesan ke WhatsApp resmi <strong>Fortune Tehnik (0858-4181-3887)</strong>:
+        </p>
+
+        <div class="rounded-2xl bg-slate-50 border border-slate-200 p-4">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Pratinjau Pesan WhatsApp</span>
+            <span id="copyFeedback" class="hidden text-xs font-semibold text-emerald-600">Tersalin!</span>
+          </div>
+          <pre id="waPreviewText" class="whitespace-pre-wrap font-sans text-xs sm:text-sm text-slate-800 leading-relaxed max-h-60 overflow-y-auto"></pre>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-3 pt-1">
+          <a id="sendWaDirectBtn" href="#" target="_blank" rel="noopener noreferrer"
+             class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-md transition">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>Kirim ke WhatsApp Sekarang</span>
+          </a>
+          <button type="button" id="copyMessageBtn"
+                  class="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold text-sm transition">
+            <i data-lucide="copy" class="w-4 h-4"></i>
+            <span>Salin</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       JAVASCRIPT INTERAKTIVITAS LENGKAP
+  ========================================================== -->
+  <script>
+    const FORTUNE_WA_NUMBER = '6285841813887';
+
+    // Render seluruh ikon Lucide
+    lucide.createIcons();
+
+    // 1. Navigasi Mobile Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+      mobileNavLinks.forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+        });
+      });
+    }
+
+    // 2. Set tanggal default hari ini pada input tanggal kunjungan
+    const visitDateInput = document.getElementById('visitDate');
+    if (visitDateInput) {
+      const today = new Date().toISOString().split('T')[0];
+      visitDateInput.min = today;
+      visitDateInput.value = today;
+    }
+
+    // 3. Fungsi pilih layanan dari kartu & gulir ke formulir
+    function selectServiceAndScroll(serviceName) {
+      const selectEl = document.getElementById('serviceType');
+      const formSection = document.getElementById('pesan-servis');
+      if (selectEl) {
+        for (let i = 0; i < selectEl.options.length; i++) {
+          if (selectEl.options[i].value === serviceName) {
+            selectEl.selectedIndex = i;
+            break;
+          }
+        }
+      }
+      if (formSection) {
+        formSection.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+
+    // 4. Penanganan Formulir Pemesanan & Redirect/Modal WhatsApp
+    const bookingForm = document.getElementById('bookingForm');
+    const formErrorBanner = document.getElementById('formErrorBanner');
+    const formErrorText = document.getElementById('formErrorText');
+    const confirmationModal = document.getElementById('confirmationModal');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+    const waPreviewText = document.getElementById('waPreviewText');
+    const sendWaDirectBtn = document.getElementById('sendWaDirectBtn');
+    const copyMessageBtn = document.getElementById('copyMessageBtn');
+    const copyFeedback = document.getElementById('copyFeedback');
+
+    function formatTanggalIndonesia(dateStr) {
+      if (!dateStr) return '-';
+      const [year, month, day] = dateStr.split('-');
+      const bulan = [
+        'Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni',
+        'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'
+      ];
+      return `${parseInt(day, 10)} ${bulan[parseInt(month, 10) - 1]} ${year}`;
+    }
+
+    if (bookingForm) {
+      bookingForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const name = document.getElementById('custName').value.trim();
+        const phone = document.getElementById('custPhone').value.trim();
+        const region = document.getElementById('custRegion').value;
+        const address = document.getElementById('custAddress').value.trim();
+        const service = document.getElementById('serviceType').value;
+        const unitDetail = document.getElementById('unitDetail').value.trim();
+        const visitDate = document.getElementById('visitDate').value;
+        const visitTime = document.getElementById('visitTime').value;
+        const notes = document.getElementById('custNotes').value.trim();
+
+        if (!name || !phone || !address || !unitDetail || !visitDate) {
+          formErrorText.textContent = 'Mohon lengkapi Nama, Nomor WhatsApp, Alamat Lengkap, Detail Unit AC, dan Tanggal Kunjungan.';
+          formErrorBanner.classList.remove('hidden');
+          formErrorBanner.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          return;
+        }
+
+        formErrorBanner.classList.add('hidden');
+
+        const formattedDate = formatTanggalIndonesia(visitDate);
+        const waMessage = [
+          'Halo *Fortune Tehnik*, saya ingin memesan layanan servis AC dengan rincian berikut:',
+          '',
+          `*Nama:* ${name}`,
+          `*No. WhatsApp:* ${phone}`,
+          `*Wilayah:* ${region}`,
+          `*Alamat Lengkap:* ${address}`,
+          `*Jenis Layanan:* ${service}`,
+          `*Unit / Kapasitas AC:* ${unitDetail}`,
+          `*Jadwal Kunjungan:* ${formattedDate} (${visitTime})`,
+          `*Keluhan / Catatan:* ${notes || '-'}`,
+          '',
+          'Mohon konfirmasi ketersediaan jadwal teknisi. Terima kasih!'
+        ].join('\n');
+
+        const waUrl = `https://wa.me/${FORTUNE_WA_NUMBER}?text=${encodeURIComponent(waMessage)}`;
+
+        waPreviewText.textContent = waMessage;
+        sendWaDirectBtn.href = waUrl;
+        confirmationModal.classList.remove('hidden');
+        confirmationModal.classList.add('flex');
+
+        // Langsung buka tab WhatsApp sekaligus tampilkan pratinjau di halaman
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
+      });
+    }
+
+    // Tutup modal
+    if (closeModalBtn && confirmationModal) {
+      closeModalBtn.addEventListener('click', () => {
+        confirmationModal.classList.add('hidden');
+        confirmationModal.classList.remove('flex');
+      });
+      confirmationModal.addEventListener('click', (e) => {
+        if (e.target === confirmationModal) {
+          confirmationModal.classList.add('hidden');
+          confirmationModal.classList.remove('flex');
+        }
+      });
+    }
+
+    // Salin teks pesan menggunakan document.execCommand('copy')
+    if (copyMessageBtn && waPreviewText) {
+      copyMessageBtn.addEventListener('click', () => {
+        const tempTextarea = document.createElement('textarea');
+        tempTextarea.value = waPreviewText.textContent;
+        tempTextarea.style.position = 'fixed';
+        tempTextarea.style.opacity = '0';
+        document.body.appendChild(tempTextarea);
+        tempTextarea.select();
+        try {
+          document.execCommand('copy');
+          copyFeedback.classList.remove('hidden');
+          setTimeout(() => copyFeedback.classList.add('hidden'), 2000);
+        } catch (err) {
+          // Abaikan jika browser membatasi
+        }
+        document.body.removeChild(tempTextarea);
+      });
+    }
+  </script>
+</body>
+</html>
+```   
