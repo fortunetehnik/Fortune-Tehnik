@@ -283,7 +283,7 @@ function gtag_report_conversion(url) {
       <!-- Grid 5 Katalog Layanan Utama -->
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         <!-- Layanan 1: Cuci AC / Cleaning -->
-        <div class="group bg-brand-surface hover:bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 hover:border-brand-primary/50 shadow-card hover:shadow-soft transition flex flex-col justify-between">
+        <div id="cuci-ac" class="group bg-brand-surface hover:bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 hover:border-brand-primary/50 shadow-card hover:shadow-soft transition flex flex-col justify-between">
           <div>
             <div class="flex items-start justify-between gap-3 mb-5">
               <div class="w-12 h-12 rounded-2xl bg-brand-ice text-brand-primary group-hover:bg-brand-primary group-hover:text-white flex items-center justify-center transition">
@@ -319,7 +319,7 @@ function gtag_report_conversion(url) {
         </div>
 
         <!-- Layanan 2: Tambah / Isi Ulang Freon -->
-        <div class="group bg-brand-surface hover:bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 hover:border-brand-primary/50 shadow-card hover:shadow-soft transition flex flex-col justify-between">
+        <div id="freon-ac" class="group bg-brand-surface hover:bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 hover:border-brand-primary/50 shadow-card hover:shadow-soft transition flex flex-col justify-between">
           <div>
             <div class="flex items-start justify-between gap-3 mb-5">
               <div class="w-12 h-12 rounded-2xl bg-brand-ice text-brand-primary group-hover:bg-brand-primary group-hover:text-white flex items-center justify-center transition">
@@ -355,7 +355,7 @@ function gtag_report_conversion(url) {
         </div>
 
         <!-- Layanan 3: Perbaikan AC Tidak Dingin / Bocor Air / Error -->
-        <div class="group bg-brand-surface hover:bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 hover:border-brand-primary/50 shadow-card hover:shadow-soft transition flex flex-col justify-between">
+        <div id="perbaikan-ac" class="group bg-brand-surface hover:bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 hover:border-brand-primary/50 shadow-card hover:shadow-soft transition flex flex-col justify-between">
           <div>
             <div class="flex items-start justify-between gap-3 mb-5">
               <div class="w-12 h-12 rounded-2xl bg-brand-ice text-brand-primary group-hover:bg-brand-primary group-hover:text-white flex items-center justify-center transition">
@@ -391,7 +391,7 @@ function gtag_report_conversion(url) {
         </div>
 
         <!-- Layanan 4: Bongkar Pasang AC / Pindahan -->
-        <div class="group bg-brand-surface hover:bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 hover:border-brand-primary/50 shadow-card hover:shadow-soft transition flex flex-col justify-between">
+        <div id="bongkar-pasang" class="group bg-brand-surface hover:bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 hover:border-brand-primary/50 shadow-card hover:shadow-soft transition flex flex-col justify-between">
           <div>
             <div class="flex items-start justify-between gap-3 mb-5">
               <div class="w-12 h-12 rounded-2xl bg-brand-ice text-brand-primary group-hover:bg-brand-primary group-hover:text-white flex items-center justify-center transition">
@@ -426,7 +426,7 @@ function gtag_report_conversion(url) {
         </div>
 
         <!-- Layanan 5: Perawatan Berkala Rumah, Kantor, Ruko & Apartemen -->
-        <div class="group md:col-span-2 lg:col-span-2 bg-gradient-to-br from-brand-surface to-brand-ice/40 hover:bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 hover:border-brand-primary/50 shadow-card hover:shadow-soft transition flex flex-col justify-between">
+        <div id="perawatan berkala" class="group md:col-span-2 lg:col-span-2 bg-gradient-to-br from-brand-surface to-brand-ice/40 hover:bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 hover:border-brand-primary/50 shadow-card hover:shadow-soft transition flex flex-col justify-between">
           <div>
             <div class="flex flex-wrap items-start justify-between gap-3 mb-5">
               <div class="w-12 h-12 rounded-2xl bg-brand-dark text-brand-accent group-hover:bg-brand-primary group-hover:text-white flex items-center justify-center transition">
@@ -460,7 +460,7 @@ function gtag_report_conversion(url) {
       </div>
 
       <!-- Catatan Estimasi Biaya -->
-      <div class="mt-8 rounded-2xl bg-brand-surface border border-slate-200/80 px-5 py-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs sm:text-sm text-slate-600">
+      <div id="harga" class="mt-8 rounded-2xl bg-brand-surface border border-slate-200/80 px-5 py-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs sm:text-sm text-slate-600">
         <div class="flex items-start sm:items-center gap-2.5">
           <i data-lucide="info" class="w-5 h-5 text-brand-primary shrink-0 mt-0.5 sm:mt-0"></i>
           <span>Tarif akhir menyesuaikan jenis AC, kapasitas PK, dan tingkat kerusakan. Teknisi selalu mengonfirmasi harga sebelum pengerjaan dimulai.</span>
