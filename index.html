@@ -78,6 +78,22 @@
 
   gtag('config', 'AW-18646588887');
 </script>
+  <!-- Event snippet for Contact conversion page
+  
+<script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18646588887/A-D_COiI-tAdENe7sbtF',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
 </head>
 <body class="antialiased selection:bg-brand-accent/30 selection:text-brand-dark">
 
